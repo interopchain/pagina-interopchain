@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Documentação Técnica - Plataforma INTEROPCHAIN</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Merriweather:wght@400;700&display=swap"
+        rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         :root {
@@ -35,7 +38,7 @@
         /* HEADER & NAVBAR */
         header {
             background-color: var(--white);
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
             position: sticky;
             top: 0;
             z-index: 1000;
@@ -149,7 +152,7 @@
 
         .card-item:hover {
             transform: translateY(-4px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
             border-color: var(--mint-green);
         }
 
@@ -240,7 +243,7 @@
             display: grid;
             grid-template-columns: 2fr 1fr 1fr;
             gap: 60px;
-            border-bottom: 1px solid rgba(255,255,255,0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
             padding-bottom: 40px;
             margin-bottom: 20px;
         }
@@ -284,6 +287,7 @@
         }
     </style>
 </head>
+
 <body>
 
     <!-- NAVBAR COM LINK DE RETORNO -->
@@ -297,7 +301,8 @@
                     <li><a href="index.html#sobre">Propósito</a></li>
                     <li><a href="index.html#arquitetura">Arquitetura</a></li>
                     <li><a href="index.html#parceiros">Ecossistema e Parceiros</a></li>
-                    <li><a href="documentacao.html" style="color: var(--mint-green); font-weight:700;">Documentação</a></li>
+                    <li><a href="documentacao.html" style="color: var(--mint-green); font-weight:700;">Documentação</a>
+                    </li>
                 </ul>
             </nav>
         </div>
@@ -306,15 +311,41 @@
     <!-- BANNER DE TÍTULO -->
     <div class="page-banner">
         <h1>Documentação Técnica e Científica</h1>
-        <p>Acesse os relatórios de execução, artigos científicos publicados em periódicos de alto impacto e a fundamentação do Modelo MEPCA.</p>
+        <p>Acesse os relatórios de execução, artigos científicos publicados em periódicos de alto impacto e a
+            fundamentação do Modelo MEPCA.</p>
     </div>
 
     <div class="doc-container">
 
-        <!-- SEÇÃO 1: RELATÓRIOS TRIMESTRAIS -->
+        <!-- SEÇÃO 1: PROJETO DE PESQUISA -->
+        <div class="section-header" id="projetos">
+            <i class="fa-solid fa-file-lines"></i>
+            <h2>1. Proposta do Projeto Interopchain</h2>
+        </div>
+
+        <div class="reports-grid">
+            <div class="card-item">
+                <div>
+                    <div class="card-title">Projeto Interopchain</div>
+                    <div class="card-meta"><i class="fa-regular fa-calendar"></i> Outubro de 2025 • WP1</div>
+                    <div class="card-desc">Proposta do Projeto Interopchain aprovada pela RNP no Programa de Redes de
+                        Colaboração em Saúde Digital 2025.</div>
+                </div>
+
+                <div class="button-group">
+                    <a href="2025ProjetoFInal-InteropchainComapart.pdf" class="btn-download"><i
+                            class="fa-solid fa-file-pdf"></i> Baixar Documento</a>
+                    <a href="Cluster17_aprWsRNP.pdf" class="btn-download"><i class="fa-solid fa-file-powerpoint"></i>
+                        Baixar Apresentação</a>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- SEÇÃO 2: RELATÓRIOS TRIMESTRAIS -->
         <div class="section-header" id="relatorios">
             <i class="fa-solid fa-file-contract"></i>
-            <h2>1. Relatórios Trimestrais de Execução</h2>
+            <h2>2. Relatórios Trimestrais de Execução</h2>
         </div>
 
         <div class="reports-grid">
@@ -322,12 +353,15 @@
                 <div>
                     <div class="card-title">Relatório Trimestral I (Mês 01 - 03)</div>
                     <div class="card-meta"><i class="fa-regular fa-calendar"></i> Março a Maio de 2026 • WP1</div>
-                    <div class="card-desc">Detalhamento da especificação de arquitetura da plataforma, modelagem dos fluxos de dados HL7 FHIR R4 e submissão da proposta de infraestrutura ao Testbed da RNP.</div>
+                    <div class="card-desc">Detalhamento da especificação de arquitetura da plataforma, modelagem dos
+                        fluxos de dados HL7 FHIR R4 e submissão da proposta de infraestrutura ao Testbed da RNP.</div>
                 </div>
-                
+
                 <div class="button-group">
-                    <a href="Interopchain_Trim1_RT.pdf" class="btn-download"><i class="fa-solid fa-file-pdf"></i> Baixar Relatório</a>
-                    <a href="Interopchain_Trim1_Apresentacao.pdf" class="btn-download"><i class="fa-solid fa-file-powerpoint"></i> Baixar Apresentação</a>
+                    <a href="Interopchain_Trim1_RT.pdf" class="btn-download"><i class="fa-solid fa-file-pdf"></i> Baixar
+                        Relatório</a>
+                    <a href="Interopchain_Trim1_Apresentacao.pdf" class="btn-download"><i
+                            class="fa-solid fa-file-powerpoint"></i> Baixar Apresentação</a>
                 </div>
             </div>
 
@@ -335,52 +369,65 @@
                 <div>
                     <div class="card-title">Relatório Trimestral II (Mês 04 - 06)</div>
                     <div class="card-meta"><i class="fa-regular fa-calendar"></i> Junho a Agosto de 2026 • WP2</div>
-                    <div class="card-desc">Avanços na articulação com a RNDS, divisão de fases de hardware com a equipe de Testbed da RNP e início da codificação dos Smart Contracts de consentimento.</div>
+                    <div class="card-desc">Avanços na articulação com a RNDS, divisão de fases de hardware com a equipe
+                        de Testbed da RNP e início da codificação dos Smart Contracts de consentimento.</div>
                 </div>
                 <a href="#" class="btn-download"> Em breve</a>
             </div>
         </div>
 
-        <!-- SEÇÃO 2: ARTIGOS PUBLICADOS -->
+        <!-- SEÇÃO 3: ARTIGOS PUBLICADOS -->
         <div class="section-header" id="artigos">
             <i class="fa-solid fa-book-open"></i>
-            <h2>2. Artigos Científicos Publicados</h2>
+            <h2>3. Artigos Científicos Publicados</h2>
         </div>
 
         <div class="reports-grid">
             <div class="card-item">
                 <div>
-                    <div class="card-title">A Cadeia de Confiança na Saúde Digital: o grande desafio da interoperabilidade</div>
-                    <div class="card-meta"><i class="fa-solid fa-newspaper"></i> Grandes Desaﬁos da Computação Aplicada à Saúde (SBC, 2026)</div>
-                    <div class="card-desc">O artigo posiciona  a  interoperabilidade  com  a  gestão  de  consentimento auditável como um desafio sociotécnico central para a computação aplicada à saúde. Apresenta  um  modelo  conceitual,  inspirado  nos  princípios  da plataforma INTEROPCHAIN, que utiliza blockchain para criar um registro imutável  e transparente do consentimento, desacoplando-o dos sistemas de prontuários. Autores: Costa, Lora, del Mestre, Vanin, Roehrs, Righi, Antunes.</div>
+                    <div class="card-title">A Cadeia de Confiança na Saúde Digital: o grande desafio da
+                        interoperabilidade</div>
+                    <div class="card-meta"><i class="fa-solid fa-newspaper"></i> Grandes Desaﬁos da Computação Aplicada
+                        à Saúde (SBC, 2026)</div>
+                    <div class="card-desc">O artigo posiciona a interoperabilidade com a gestão de consentimento
+                        auditável como um desafio sociotécnico central para a computação aplicada à saúde. Apresenta um
+                        modelo conceitual, inspirado nos princípios da plataforma INTEROPCHAIN, que utiliza blockchain
+                        para criar um registro imutável e transparente do consentimento, desacoplando-o dos sistemas de
+                        prontuários. Autores: Costa, Lora, del Mestre, Vanin, Roehrs, Righi, Antunes.</div>
                 </div>
-                <a href="https://doi.org/10.5753/sbc.19871.1.5" stroke="_blank" class="btn-download"><i class="fa-solid fa-arrow-up-right-from-square"></i> Acessar Publicação</a>
+                <a href="https://doi.org/10.5753/sbc.19871.1.5" stroke="_blank" class="btn-download"><i
+                        class="fa-solid fa-arrow-up-right-from-square"></i> Acessar Publicação</a>
             </div>
 
-            
+
         </div>
 
-        <!-- SEÇÃO 3: MODELO MEPCA -->
+        <!-- SEÇÃO 4: MODELO MEPCA -->
         <div class="section-header" id="mepca">
             <i class="fa-solid fa-layer-group"></i>
-            <h2>3. Modelo MEPCA (*Maximize, Encrypt, Prove, Comply, Adapt*)</h2>
+            <h2>4. Modelo MEPCA (*Maximize, Encrypt, Prove, Comply, Adapt*)</h2>
         </div>
 
         <div class="mepca-box">
-            <p>O <strong>Modelo MEPCA</strong> é a arquitetura conceitual e matemática desenvolvida pelo grupo de pesquisa que fundamenta a plataforma INTEROPCHAIN. Ele resolve o dilema entre o alto custo do armazenamento em Blockchain e a necessidade de imutabilidade na gestão da saúde digital.</p>
-            
+            <p>O <strong>Modelo MEPCA</strong> é a arquitetura conceitual e matemática desenvolvida pelo grupo de
+                pesquisa que fundamenta a plataforma INTEROPCHAIN. Ele resolve o dilema entre o alto custo do
+                armazenamento em Blockchain e a necessidade de imutabilidade na gestão da saúde digital.</p>
+
             <div class="mepca-grid">
                 <div class="mepca-step">
                     <h4>M - Maximize</h4>
-                    <p>Maximiza o uso <em>on-chain</em> apenas para metadados, regras de acesso e registros imutáveis de consentimento do titular.</p>
+                    <p>Maximiza o uso <em>on-chain</em> apenas para metadados, regras de acesso e registros imutáveis de
+                        consentimento do titular.</p>
                 </div>
                 <div class="mepca-step">
                     <h4>E - Encrypt</h4>
-                    <p>Garante que todos os Prontuários Eletrônicos (PEC) e biossinais IoT sejam cifrados antes da persistência distribuída <em>off-chain</em> em IPFS.</p>
+                    <p>Garante que todos os Prontuários Eletrônicos (PEC) e biossinais IoT sejam cifrados antes da
+                        persistência distribuída <em>off-chain</em> em IPFS.</p>
                 </div>
                 <div class="mepca-step">
                     <h4>P - Prove</h4>
-                    <p>Utiliza o algoritmo <em>Hash Proof</em> e Provas de Conhecimento Zero (ZKP) para provar a validade do dado FHIR sem revelá-lo.</p>
+                    <p>Utiliza o algoritmo <em>Hash Proof</em> e Provas de Conhecimento Zero (ZKP) para provar a
+                        validade do dado FHIR sem revelá-lo.</p>
                 </div>
                 <div class="mepca-step">
                     <h4>C - Comply</h4>
@@ -388,9 +435,87 @@
                 </div>
                 <div class="mepca-step">
                     <h4>A - Adapt</h4>
-                    <p>Arquitetura modular de microsserviços capaz de se adaptar a diferentes barramentos hospitalares e sensores de saúde.</p>
+                    <p>Arquitetura modular de microsserviços capaz de se adaptar a diferentes barramentos hospitalares e
+                        sensores de saúde.</p>
                 </div>
             </div>
+        </div>
+        <!-- SEÇÃO 5: MODELAGEM FHIR -->
+        <div class="section-header" id="fhir">
+            <i class="fa-solid fa-code"></i>
+            <h2>5. Modelagem FHIR</h2>
+        </div>
+
+        <div class="reports-grid">
+            <!-- Card 1: Relatório de Perfis -->
+            <div class="card-item">
+                <div>
+                    <div class="card-title">Análise de Perfis FHIR na RNDS</div>
+                    <div class="card-meta"><i class="fa-solid fa-file-shield"></i> Documentação Técnica</div>
+                    <div class="card-desc">Uma abordagem bottom-up para compreender a arquitetura de dados da Rede
+                        Nacional de Dados em Saúde (RNDS), suas interdependências de perfis e os desafios para o
+                        desenvolvimento de software no SUS.</div>
+                </div>
+                <div class="button-group" style="margin-top: 15px;">
+                    <a href="relatorio_perfis_rnds_fhir-2.html" class="btn-download"><i
+                            class="fa-solid fa-up-right-from-square"></i> Acessar Relatório</a>
+                </div>
+            </div>
+
+            <!-- Card 2: Exemplos JSON -->
+            <div class="card-item">
+                <div>
+                    <div class="card-title">Estudo de Caso: Idoso Diabético (DM2)</div>
+                    <div class="card-meta"><i class="fa-solid fa-database"></i> Exemplos JSON FHIR</div>
+                    <div class="card-desc">Conjunto de exemplos práticos de recursos FHIR (Glicemia Capilar, CGM,
+                        Pressão Arterial) estruturados para o estudo de caso de um paciente idoso com
+                        Diabetes Mellitus tipo 2 utilizando o manual de integração RAC da RNDS.</div>
+                </div>
+                <div class="button-group" style="margin-top: 15px;">
+                    <a href="exemplos_json_fhir.html" class="btn-download"><i
+                            class="fa-solid fa-up-right-from-square"></i> Ver Exemplos</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- SEÇÃO 6: DIVULGAÇÃO DE CONHECIMENTO (Anteriormente Seção 5) -->
+        <div class="section-header" id="divulgacao">
+            <i class="fa-solid fa-bullhorn"></i>
+            <h2>6. Divulgação do Conhecimento</h2>
+        </div>
+
+        <div class="reports-grid">
+            <div class="card-item">
+                <div>
+                    <div class="card-title">Em breve</div>
+                    <div class="card-meta"><i class="fa-regular fa-calendar"></i> Agosto de 2026</div>
+                    <div class="card-desc">Descrição</div>
+                </div>
+
+                <div class="button-group">
+                    <a href="#" class="btn-download"><i class="fa-solid fa-file-pdf"></i>Em breve</a>
+                </div>
+            </div>
+        </div>
+        <!-- SEÇÃO 6: DIVULGAÇÃO DE CONHECIMENTO -->
+        <div class="section-header" id="projetos">
+            <i class="fa-solid fa-bullhorn"></i>
+            <h2>5. Divulgação do Conhecimento</h2>
+        </div>
+
+        <div class="reports-grid">
+            <div class="card-item">
+                <div>
+                    <div class="card-title">Em breve</div>
+                    <div class="card-meta"><i class="fa-regular fa-calendar"></i> Agosto de 2026</div>
+                    <div class="card-desc">Descrição</div>
+                </div>
+
+                <div class="button-group">
+                    <a href="#" class="btn-download"><i class="fa-solid fa-file-pdf"></i>Em breve</a>
+                </div>
+            </div>
+
         </div>
 
     </div>
@@ -400,7 +525,8 @@
         <div class="footer-container">
             <div class="footer-info">
                 <h4>INTEROPCHAIN-Saúde.BR</h4>
-                <p>Iniciativa promovida pela Rede Nacional de Ensino e Pesquisa (RNP) através do Programa Redes de Colaboração em Saúde Digital.</p>
+                <p>Iniciativa promovida pela Rede Nacional de Ensino e Pesquisa (RNP) através do Programa Redes de
+                    Colaboração em Saúde Digital.</p>
             </div>
             <div class="footer-links">
                 <h5>Pesquisa</h5>
@@ -424,4 +550,5 @@
     </footer>
 
 </body>
+
 </html>
