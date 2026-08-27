@@ -304,7 +304,8 @@
                     <p>Sobre as terminologias, o manual indica para a <i>observation</i> utilizar o perfil
                         <strong>BRMedidaObservada</strong>. Nesse perfil deve-se usar o valueset
                         <strong>BRTipoObservacao</strong> e os codesystems <strong>BRTabelaSUS</strong> e o próprio
-                        BRTipoObservacao.</p>
+                        BRTipoObservacao.
+                    </p>
                     <p>Nós inclusive achamos exemplos no e-SUS APS que utilizam os códigos do BRTabelaSUS. Esses códigos
                         estão publicados no <i>simplifier.net</i> no perfil da RNDS.</p>
                 </div>
@@ -401,11 +402,6 @@
             <pre><code>{
     <span class="json-key">"resourceType"</span>: <span class="json-string">"Observation"</span>,
     <span class="json-key">"id"</span>: <span class="json-string">"glicose-intersticial-cgm-001"</span>,
-    <span class="json-key">"meta"</span>: {
-        <span class="json-key">"profile"</span>: [
-            <span class="json-string">"http://www.saude.gov.br/fhir/r4/StructureDefinition/BRMedidaObservada"</span>
-        ]
-    },
     <span class="json-key">"status"</span>: <span class="json-string">"final"</span>,
     <span class="json-key">"code"</span>: {
         <span class="json-key">"coding"</span>: [
@@ -530,10 +526,10 @@
             {
                 <span class="json-key">"system"</span>: <span class="json-string">"http://loinc.org"</span>,
                 <span class="json-key">"code"</span>: <span class="json-string">"8480-6"</span>,
-                <span class="json-key">"display"</span>: <span class="json-string">"Systolic blood pressure"</span>
+                <span class="json-key">"display"</span>: <span class="json-string">"Pressão Arterial Sistólica"</span>
             }
         ],
-        <span class="json-key">"text"</span>: <span class="json-string">"Systolic blood pressure"</span>
+        <span class="json-key">"text"</span>: <span class="json-string">"Pressão Arterial Sistólica"</span>
     },
     <span class="json-key">"valueQuantity"</span>: {
         <span class="json-key">"value"</span>: <span class="json-number">120</span>,
@@ -545,8 +541,8 @@
         <span class="json-key">"coding"</span>: [
             {
                 <span class="json-key">"system"</span>: <span class="json-string">"http://www.saude.gov.br/fhir/r4/CodeSystem/BRLocalAfericao"</span>,
-                <span class="json-key">"code"</span>: <span class="json-string">"1"</span>,
-                <span class="json-key">"display"</span>: <span class="json-string">"Pulso Esquerdo"</span>
+                <span class="json-key">"code"</span>: <span class="json-string">"6"</span>,
+                <span class="json-key">"display"</span>: <span class="json-string">"Pulso esquerdo"</span>
             }
         ]
     },
@@ -588,10 +584,10 @@
             {
                 <span class="json-key">"system"</span>: <span class="json-string">"http://loinc.org"</span>,
                 <span class="json-key">"code"</span>: <span class="json-string">"8462-4"</span>,
-                <span class="json-key">"display"</span>: <span class="json-string">"Diastolic blood pressure"</span>
+                <span class="json-key">"display"</span>: <span class="json-string">"Pressão Arterial Diastólica"</span>
             }
         ],
-        <span class="json-key">"text"</span>: <span class="json-string">"Diastolic blood pressure"</span>
+        <span class="json-key">"text"</span>: <span class="json-string">"Pressão Arterial Diastólica"</span>
     },
     <span class="json-key">"valueQuantity"</span>: {
         <span class="json-key">"value"</span>: <span class="json-number">80</span>,
@@ -603,8 +599,8 @@
         <span class="json-key">"coding"</span>: [
             {
                 <span class="json-key">"system"</span>: <span class="json-string">"http://www.saude.gov.br/fhir/r4/CodeSystem/BRLocalAfericao"</span>,
-                <span class="json-key">"code"</span>: <span class="json-string">"1"</span>,
-                <span class="json-key">"display"</span>: <span class="json-string">"Pulso Esquerdo"</span>
+                <span class="json-key">"code"</span>: <span class="json-string">"6"</span>,
+                <span class="json-key">"display"</span>: <span class="json-string">"Pulso esquerdo"</span>
             }
         ]
     },
