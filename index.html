@@ -1,442 +1,43 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Conheça a plataforma INTEROPCHAIN, seus pilares, arquitetura e instituições parceiras.">
     <title>Plataforma INTEROPCHAIN - Saúde Digital Baseada em Blockchain</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&amp;family=Merriweather:wght@400;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-    <style>
-        :root {
-            --primary-blue: #005088;
-            --mint-green: #11caa0;
-            --cream-bg: #f3f0df;
-            --dark-text: #1e293b;
-            --light-blue: #f0f7fc;
-            --white: #ffffff;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
-        body {
-            font-family: 'DM Sans', sans-serif;
-            color: var(--dark-text);
-            background-color: var(--white);
-            line-height: 1.6;
-        }
-
-        /* NAVBAR */
-        header {
-            background-color: var(--white);
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-        }
-
-        .nav-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 12px 20px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo-container {
-            display: flex;
-            align-items: center;
-        }
-
-        .logo-img {
-            height: 80px; /* Altura aumentada do logotipo */
-            width: auto;
-            object-fit: contain;
-        }
-
-        .logo-title {
-            font-family: 'Merriweather', serif;
-            font-size: 30px; /* Tamanho da fonte aumentado proporcionalmente */
-            font-weight: 700;
-            color: var(--primary-blue);
-        }
-
-
-        nav ul {
-            display: flex;
-            list-style: none;
-            gap: 30px;
-        }
-
-        nav ul a {
-            text-decoration: none;
-            color: var(--dark-text);
-            font-weight: 500;
-            transition: color 0.3s;
-        }
-
-        nav ul a:hover {
-            color: var(--mint-green);
-        }
-
-        .btn-portal {
-            background-color: var(--primary-blue);
-            color: var(--white);
-            padding: 10px 20px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 500;
-            transition: background-color 0.3s;
-        }
-
-        .btn-portal:hover {
-            background-color: #003d66;
-        }
-
-        /* HERO SECTION */
-        .hero {
-            background-color: var(--cream-bg);
-            padding: 90px 20px;
-            position: relative;
-            overflow: hidden;
-        }
-
-        .hero-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 60px;
-            align-items: center;
-        }
-
-        .hero-text h1 {
-            font-family: 'Merriweather', serif;
-            font-size: 44px;
-            color: var(--primary-blue);
-            line-height: 1.2;
-            margin-bottom: 24px;
-        }
-
-        .hero-text p {
-            font-size: 18px;
-            margin-bottom: 30px;
-            color: #475569;
-        }
-
-        .hero-buttons {
-            display: flex;
-            gap: 20px;
-        }
-
-        .btn-primary {
-            background-color: var(--mint-green);
-            color: var(--primary-blue);
-            padding: 14px 28px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 700;
-            box-shadow: 0 4px 12px rgba(17, 202, 160, 0.3);
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .btn-primary:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 6px 18px rgba(17, 202, 160, 0.4);
-        }
-
-        .btn-secondary {
-            border: 2px solid var(--primary-blue);
-            color: var(--primary-blue);
-            padding: 12px 26px;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: 700;
-            transition: background-color 0.3s;
-        }
-
-        .btn-secondary:hover {
-            background-color: rgba(0, 80, 136, 0.05);
-        }
-
-        .hero-image {
-            display: flex;
-            justify-content: center;
-        }
-
-        .hero-image img {
-            max-width: 100%;
-            border-radius: 20px;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
-        }
-
-        /* SOBRE / PROPÓSITO */
-        .sobre {
-            padding: 90px 20px;
-            max-width: 1200px;
-            margin: 0 auto;
-            text-align: center;
-        }
-
-        .section-tag {
-            color: var(--mint-green);
-            text-transform: uppercase;
-            font-weight: 700;
-            letter-spacing: 2px;
-            margin-bottom: 10px;
-            display: block;
-        }
-
-        .sobre h2 {
-            font-family: 'Merriweather', serif;
-            font-size: 36px;
-            color: var(--primary-blue);
-            margin-bottom: 40px;
-        }
-
-        .pillars {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
-            margin-top: 40px;
-        }
-
-        .pillar-card {
-            background-color: var(--light-blue);
-            padding: 40px 30px;
-            border-radius: 12px;
-            text-align: left;
-            border-bottom: 5px solid transparent;
-            transition: transform 0.3s, border-color 0.3s;
-        }
-
-        .pillar-card:hover {
-            transform: translateY(-5px);
-            border-color: var(--mint-green);
-        }
-
-        .pillar-card i {
-            font-size: 36px;
-            color: var(--primary-blue);
-            margin-bottom: 24px;
-        }
-
-        .pillar-card h3 {
-            font-family: 'Merriweather', serif;
-            font-size: 22px;
-            color: var(--primary-blue);
-            margin-bottom: 16px;
-        }
-
-        /* ARQUITETURA LÓGICA */
-        .arquitetura {
-            background-color: #0f172a;
-            color: var(--white);
-            padding: 90px 20px;
-        }
-
-        .arquitetura-container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .arquitetura h2 {
-            font-family: 'Merriweather', serif;
-            font-size: 36px;
-            color: var(--mint-green);
-            text-align: center;
-            margin-bottom: 60px;
-        }
-
-        .flow-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 20px;
-        }
-
-        .flow-step {
-            background-color: rgba(255,255,255,0.05);
-            padding: 30px;
-            border-radius: 10px;
-            border: 1px solid rgba(255,255,255,0.1);
-            position: relative;
-        }
-
-        .flow-step::after {
-            content: '\279C';
-            position: absolute;
-            right: -15px;
-            top: 50%;
-            transform: translateY(-50%);
-            font-size: 24px;
-            color: var(--mint-green);
-            z-index: 2;
-        }
-
-        .flow-step:last-child::after { display: none; }
-
-        .step-num {
-            font-size: 40px;
-            font-weight: 700;
-            color: var(--mint-green);
-            opacity: 0.3;
-            margin-bottom: 10px;
-        }
-
-        .flow-step h4 {
-            font-size: 18px;
-            margin-bottom: 12px;
-            color: var(--white);
-        }
-
-        /* PARCEIROS E ECOSSISTEMA */
-        .parceiros-section {
-            padding: 80px 20px;
-            background-color: #f8fafc;
-            text-align: center;
-        }
-
-        .parceiros-container {
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .group-title {
-            font-family: 'Merriweather', serif;
-            color: var(--primary-blue);
-            font-size: 22px;
-            margin-top: 40px;
-            margin-bottom: 25px;
-            position: relative;
-            display: inline-block;
-        }
-
-        .group-title::after {
-            content: '';
-            display: block;
-            width: 50px;
-            height: 3px;
-            background-color: var(--mint-green);
-            margin: 8px auto 0;
-            border-radius: 2px;
-        }
-
-        .logos-flex {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 35px;
-            margin-bottom: 30px;
-        }
-
-        .logo-card {
-            background-color: var(--white);
-            padding: 15px 25px;
-            border-radius: 10px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.04);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            min-height: 80px;
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .logo-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
-        }
-
-        .logo-card img {
-            height: 50px;
-            width: auto;
-            max-width: 160px;
-            object-fit: contain;
-        }
-
-        footer {
-            background-color: var(--primary-blue);
-            color: var(--white);
-            padding: 60px 20px 20px;
-        }
-
-        .footer-container {
-            max-width: 1200px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr;
-            gap: 60px;
-            border-bottom: 1px solid rgba(255,255,255,0.1);
-            padding-bottom: 40px;
-            margin-bottom: 20px;
-        }
-
-        .footer-info h4 {
-            font-family: 'Merriweather', serif;
-            font-size: 22px;
-            margin-bottom: 20px;
-            color: var(--mint-green);
-        }
-
-        .footer-links h5 {
-            font-size: 16px;
-            margin-bottom: 20px;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-
-        .footer-links ul {
-            list-style: none;
-        }
-
-        .footer-links ul li {
-            margin-bottom: 12px;
-        }
-
-        .footer-links ul a {
-            color: #cbd5e1;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .footer-links ul a:hover {
-            color: var(--mint-green);
-        }
-
-        .copyright {
-            text-align: center;
-            color: #94a3b8;
-            font-size: 14px;
-        }
-    </style>
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/home.css">
+    <script src="assets/js/main.js" defer></script>
 </head>
 <body>
-
-    <!-- NAVBAR COM LOGO OFICIAL DO INTEROPCHAIN -->
-    <header>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="site-header">
         <div class="nav-container">
-            <div class="logo-container">
-                <img src="logoInteropchain.png" alt="Logo INTEROPCHAIN" class="logo-img">
-            </div>
-            <nav>
+            <a href="index.html" class="logo-container" aria-label="INTEROPCHAIN — início">
+                <img src="assets/images/logoInteropchain.png" alt="" class="logo-img" data-fallback-image>
+                <span class="brand-fallback" data-image-fallback hidden>INTEROPCHAIN<span>Saúde.BR</span></span>
+            </a>
+            <button type="button" class="menu-toggle" aria-controls="site-nav" aria-expanded="false" hidden>
+                <span class="menu-icon" aria-hidden="true"></span><span>Menu</span>
+            </button>
+            <nav id="site-nav" aria-label="Navegação principal">
                 <ul>
-                    <li><a href="#sobre">Propósito</a></li>
-                    <li><a href="#arquitetura">Arquitetura</a></li>
-                    <li><a href="#parceiros">Ecossistema e Parceiros</a></li>
+                    <li><a href="index.html" aria-current="page">Início</a></li>
+                    <li><a href="index.html#sobre">Propósito</a></li>
+                    <li><a href="index.html#arquitetura">Arquitetura</a></li>
+                    <li><a href="index.html#parceiros">Ecossistema e Parceiros</a></li>
                     <li><a href="documentacao.html">Documentação</a></li>
+                    <li><a href="integrantes.html">Integrantes</a></li>
                 </ul>
             </nav>
-            <!--<a href="#" class="btn-portal">Acessar Sandbox</a> -->
         </div>
     </header>
-
-    <!-- HERO -->
+    <main id="conteudo">
+<!-- HERO -->
     <section class="hero">
         <div class="hero-container">
             <div class="hero-text">
@@ -450,7 +51,8 @@ blockchain.</span>
                 </div>
             </div>
             <div class="hero-image">
-                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80" alt="Saúde Digital">
+                <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=600&q=80" alt="Saúde Digital" width="600" height="400" data-fallback-image>
+                <div class="hero-fallback" data-image-fallback hidden><span aria-hidden="true">HL7 FHIR R4 &middot; Blockchain</span><strong>Saúde digital conectada</strong><span>Interoperabilidade &middot; Confiança &middot; Consentimento</span></div>
             </div>
         </div>
     </section>
@@ -461,17 +63,17 @@ blockchain.</span>
         <h2>Os Três Pilares da Plataforma</h2>
         <div class="pillars">
             <div class="pillar-card">
-                <i class="fa-solid fa-shield-halved"></i>
+                <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
                 <h3>Soberania do Paciente</h3>
                 <p>Controle granular total. Através de Smart Contracts imutáveis, o titular autoriza ou revoga o acesso aos seus prontuários médicos de forma instantânea e transparente.</p>
             </div>
             <div class="pillar-card">
-                <i class="fa-solid fa-network-wired"></i>
+                <i class="fa-solid fa-network-wired" aria-hidden="true"></i>
                 <h3>Interoperabilidade Nativa</h3>
                 <p>Adoção integral do padrão HL7 FHIR R4 e perfis regulatórios da RNDS, quebrando os tradicionais silos de dados das instituições de saúde.</p>
             </div>
             <div class="pillar-card">
-                <i class="fa-solid fa-user-lock"></i>
+                <i class="fa-solid fa-user-lock" aria-hidden="true"></i>
                 <h3>Segurança Avançada</h3>
                 <p>Modelo híbrido com armazenamento off-chain criptografado via IPFS e validação de integridade on-chain através do algoritmo exclusivo Hash Proof.</p>
             </div>
@@ -496,7 +98,7 @@ blockchain.</span>
                 <div class="flow-step">
                     <div class="step-num">03</div>
                     <h4>Persistência IPFS</h4>
-                    <p>O payload volumoso e biossinais clínicos são persistidos de forma distribuída fora da blockchain (*off-chain*).</p>
+                    <p>O payload volumoso e biossinais clínicos são persistidos de forma distribuída fora da blockchain (<em>off-chain</em>).</p>
                 </div>
                 <div class="flow-step">
                     <div class="step-num">04</div>
@@ -511,58 +113,63 @@ blockchain.</span>
     <section id="parceiros" class="parceiros-section">
         <div class="parceiros-container">
             <span class="section-tag">Rede de Competência</span>
-            <h2 style="font-family: 'Merriweather', serif; font-size: 36px; color: var(--primary-blue);">Instituições Parceiras e Colaboradoras</h2>
+            <h2 class="partners-title">Instituições Parceiras e Colaboradoras</h2>
 
             <!-- PARCEIROS PRINCIPAIS DO CLUSTER -->
             <h3 class="group-title">Instituições do Cluster e Unidades RUTE</h3>
             <div class="logos-flex">
-                <div class="logo-card"><img src="logo_unisinos.png" alt="UNISINOS"></div>
-                <div class="logo-card"><img src="logo_ifsul.png" alt="IFSUL"></div>
-                <div class="logo-card"><img src="logo_cimatec.png" alt="Senai CIMATEC"></div>
-                <div class="logo-card"><img src="logo_bahiana.png" alt="Escola Bahiana de Medicina e Saúde Pública"></div>
-                <div class="logo-card"><img src="logo_rnp.png" alt="RNP"></div>
-                <div class="logo-card"><img src="logo_hcpa.png" alt="HCPA"></div>
-                <div class="logo-card"><img src="logo_santacasa.png" alt="Santa Casa de Porto Alegre"></div>
-                <div class="logo-card"><img src="logo_ghc.png" alt="GHC - Grupo Hospitalar Conceição"></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_unisinos.png" alt="UNISINOS" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>UNISINOS</span></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_ifsul.png" alt="IFSUL" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>IFSUL</span></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_cimatec.png" alt="Senai CIMATEC" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>Senai CIMATEC</span></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_bahiana.png" alt="Escola Bahiana de Medicina e Saúde Pública" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>Escola Bahiana de Medicina e Saúde Pública</span></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_rnp.png" alt="RNP" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>RNP</span></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_hcpa.png" alt="HCPA" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>HCPA</span></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_santacasa.png" alt="Santa Casa de Porto Alegre" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>Santa Casa de Porto Alegre</span></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_ghc.png" alt="GHC - Grupo Hospitalar Conceição" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>GHC - Grupo Hospitalar Conceição</span></div>
             </div>
 
             <!-- PARCEIROS UNIVERSITÁRIOS COLABORADORES -->
             <h3 class="group-title">Colaboração Universitária</h3>
             <div class="logos-flex">
-                <div class="logo-card"><img src="logo_utfpr.png" alt="UTFPR"></div>
-                <div class="logo-card"><img src="logo_unb.png" alt="UNB"></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_utfpr.png" alt="UTFPR" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>UTFPR</span></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_unb.png" alt="UNB" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>UNB</span></div>
             </div>
 
             <!-- PREFEITURAS PARCEIRAS -->
             <h3 class="group-title">Apoio Governamental Municipal</h3>
             <div class="logos-flex">
-                <div class="logo-card"><img src="logo_poa.png" alt="Prefeitura de Porto Alegre"></div>
-                <div class="logo-card"><img src="logo_gravatai.png" alt="Prefeitura de Gravataí"></div>
-                <div class="logo-card"><img src="logo_saoleopoldo.png" alt="Prefeitura de São Leopoldo"></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_poa.png" alt="Prefeitura de Porto Alegre" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>Prefeitura de Porto Alegre</span></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_gravatai.png" alt="Prefeitura de Gravataí" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>Prefeitura de Gravataí</span></div>
+                <div class="logo-card"><img src="assets/images/partners/logo_saoleopoldo.png" alt="Prefeitura de São Leopoldo" loading="lazy" data-fallback-image><span class="partner-fallback" data-image-fallback hidden>Prefeitura de São Leopoldo</span></div>
+            </div>
+            <div class="team-cta">
+                <h3>Conheça os integrantes do projeto</h3>
+                <p>Pesquisadores e colaboradores das instituições participantes do INTEROPCHAIN.</p>
+                <a class="btn-secondary" href="integrantes.html">Ver integrantes <span aria-hidden="true">→</span></a>
             </div>
         </div>
     </section>
-
-    <!-- FOOTER -->
-    <footer>
+    </main>
+    <footer class="site-footer">
         <div class="footer-container">
             <div class="footer-info">
-                <h4>INTEROPCHAIN-Saúde.BR</h4>
+                <h2>INTEROPCHAIN-Saúde.BR</h2>
                 <p>Iniciativa promovida pela Rede Nacional de Ensino e Pesquisa (RNP) através do Programa Redes de Colaboração em Saúde Digital.</p>
             </div>
             <div class="footer-links">
-                <h5>Pesquisa</h5>
+                <h2>Pesquisa</h2>
                 <ul>
                     <li><a href="documentacao.html#relatorios">Relatórios Trimestrais</a></li>
                     <li><a href="documentacao.html#artigos">Artigos Publicados</a></li>
                     <li><a href="documentacao.html#mepca">Modelo MEPCA</a></li>
+                    <li><a href="integrantes.html">Integrantes do Projeto</a></li>
                 </ul>
             </div>
             <div class="footer-links">
-                <h5>Contato</h5>
+                <h2>Contato</h2>
                 <ul>
                     <li><a href="mailto:cac@unisinos.br">cac@unisinos.br</a></li>
-                    <li><a href="#">Softwarelab UNISINOS</a></li>
+                    <li>Softwarelab UNISINOS</li>
                 </ul>
             </div>
         </div>
@@ -570,6 +177,5 @@ blockchain.</span>
             <p>&copy; 2026 Projeto INTEROPCHAIN. Desenvolvido para o SUS Digital e fomento científico nacional.</p>
         </div>
     </footer>
-
 </body>
 </html>

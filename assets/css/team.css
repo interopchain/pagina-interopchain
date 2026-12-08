@@ -1,0 +1,39 @@
+/* Pagina de integrantes. */
+.banner-eyebrow { display: block; text-transform: uppercase; color: #8bf4dd; letter-spacing: .12em; font-size: 12px; font-weight: 700; margin-bottom: 13px; }
+.team-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: min(100%, 570px); margin: 32px auto 0; border: 1px solid #ffffff35; border-radius: 12px; background: #ffffff0d; }
+.team-stats > div { padding: 13px 5px; display: grid; gap: 2px; }
+.team-stats > div + div { border-left: 1px solid #ffffff35; }
+.team-stats strong { font-size: clamp(25px, 4vw, 35px); line-height: 1.25; color: #fff; }
+.team-stats span { color: #e4f0f8; font-size: clamp(12px, 2vw, 15px); }
+.team-container { max-width: var(--page-width); margin: 0 auto; padding: clamp(32px, 6vw, 64px) var(--gutter) clamp(45px, 7vw, 80px); }
+.team-intro { display: flex; justify-content: space-between; gap: 24px; align-items: flex-end; margin-bottom: 28px; }
+.team-intro h2 { color: var(--primary-blue); font-family: var(--heading-font); font-size: clamp(22px, 3vw, 30px); line-height: 1.35; margin-bottom: 8px; }
+.team-intro p { color: #475569; }
+.team-search { flex: 0 1 355px; position: relative; min-width: 0; }
+.team-search label { display: block; font-size: 13px; font-weight: 700; margin-bottom: 5px; color: var(--primary-blue); }
+.search-field { display: flex; align-items: center; gap: 10px; border: 1px solid var(--border-color); border-radius: 8px; padding: 0 13px; background: white; color: var(--primary-blue); }
+.search-field:focus-within { outline: 2px solid var(--mint-dark); outline-offset: 2px; }
+.search-field input { border: 0; background: transparent; color: var(--dark-text); width: 100%; min-width: 0; min-height: 46px; outline: none; }
+.search-status { font-size: 13px; margin-top: 4px; min-height: 21px; }
+.institution-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: stretch; }
+.institution-card { min-width: 0; background: radial-gradient(ellipse at top right, #eaf8f5 0%, transparent 60%), white; border: 1px solid #dbe6ee; border-radius: 14px; padding: clamp(16px, 2.5vw, 26px); box-shadow: 0 4px 18px #0f172a06; }
+.institution-featured { grid-column: 1 / -1; border-top: 4px solid var(--mint-green); }
+.institution-header { display: flex; gap: 15px; align-items: center; padding-bottom: 16px; border-bottom: 1px solid #dbe6ee; }
+.institution-logo { display: flex; flex: 0 0 90px; min-height: 67px; align-items: center; justify-content: center; text-align: center; border: 1px solid #dbe6ee; border-radius: 9px; background: white; padding: 7px; color: var(--primary-blue); font-weight: 700; font-size: 12px; }
+.institution-logo img { max-width: 100%; max-height: 50px; object-fit: contain; }
+.institution-title { min-width: 0; }
+.institution-label { display: block; font-weight: 700; font-size: 12px; color: var(--mint-dark); margin-bottom: 3px; }
+.institution-title h2 { font-family: var(--heading-font); color: var(--primary-blue); font-size: clamp(16px, 2.1vw, 20px); line-height: 1.4; }
+.institution-count { display: block; color: #526277; font-size: 13px; margin-top: 5px; }
+.member-list { display: grid; list-style: none; gap: 7px; margin-top: 15px; }
+.institution-featured .member-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 18px; }
+.member { display: flex; gap: 11px; align-items: center; min-width: 0; padding: 8px 10px; border: 1px solid transparent; border-radius: 8px; }
+.member-initials { flex: 0 0 38px; height: 38px; display: grid; place-items: center; border-radius: 50%; background: #e8f2f9; color: var(--primary-blue); font-weight: 700; font-size: 13px; }
+.member-name { display: block; font-weight: 500; line-height: 1.4; }
+.member-lead { background: #edf9f6; border-color: #cbece2; }
+.member-lead .member-initials { background: #cdeee4; color: #075b49; }
+.member-lead .member-name { font-weight: 700; }
+.member-role { display: block; color: #07664f; font-size: 13px; font-weight: 700; margin-top: 3px; }
+.empty-state { padding: 30px 18px; text-align: center; color: #475569; background: var(--light-blue); border-radius: 10px; }
+@media (max-width: 760px) { .team-intro { flex-direction: column; align-items: stretch; gap: 18px; } .team-search { flex-basis: auto; } .institution-grid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .institution-featured .member-list { grid-template-columns: 1fr; } .institution-logo { flex-basis: 67px; min-height: 58px; } .institution-header { gap: 10px; } .member { padding-inline: 5px; } }
